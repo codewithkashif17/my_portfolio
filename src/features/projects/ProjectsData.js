@@ -3,10 +3,11 @@ import {
   FaReact,
   FaNodeJs,
   FaCode,
-  FaCss3Alt 
+  FaCss3Alt
 } from "react-icons/fa";
 
 import {
+  SiHtml5,
   SiMongodb,
   SiExpress,
   SiTailwindcss,
@@ -290,5 +291,70 @@ export const PROJECTS_DATA = [
     live: "https://3-d-design-portfolio.vercel.app/",
   },
 },
+
+
+{
+  id: 6,
+  title: "ShapeCraft - Object-Oriented Graphics Editor",
+  shortTitle: "ShapeCraft",
+  category: "Web",
+  featured: true,
+
+  description:
+    "A lightweight object-oriented graphics editor built with React, JavaScript, Vite, and SVG. It provides an interactive canvas for creating, selecting, moving, resizing, and styling shapes with a clean and responsive dark interface.",
+
+  image: "./shapeCrapt_Pic.png",
+
+  technologies: [
+    {
+      name: "JavaScript (ES6+)",
+      icon: SiJavascript,
+    },
+    {
+      name: "React 18",
+      icon: FaReact,
+    },
+    {
+      name: "Vite 6",
+      icon: SiVite,
+    },
+    {
+      name: "HTML5",
+      icon: SiHtml5,
+    },
+    {
+      name: "CSS3",
+      icon: FaCss3Alt,
+    },
+    {
+      name: "SVG",
+      icon: FaCode,
+    },
+  ],
+
+  features: [
+    "Create circles, rectangles, lines, and triangles",
+    "Select and drag shapes on the SVG canvas",
+    "Resize shapes using canvas handles",
+    "Edit fill and stroke colors",
+    "Adjust stroke width and dimensions",
+    "Delete selected shapes and reset canvas",
+    "Keyboard shortcuts for editor controls",
+    "Responsive dark interface",
+    "Object-oriented architecture with inheritance and polymorphism",
+    "Unit testing with Node.js built-in test runner",
+  ],
+
+  stats: {
+    type: "Web Application",
+    status: "Completed",
+  },
+
+  links: {
+    github: "https://github.com/codewithkashif17/ShapeCraft",
+    live: "https://shapecraft-8hid4u63q-code-with-kashi.vercel.app/",
+  },
+},
+
 
 ];
