@@ -33,7 +33,7 @@ function LiveBadge({ lastUpdated, isRefreshing, onRefresh }) {
     <button
       type="button"
       onClick={onRefresh}
-      title="Refresh GitHub data"
+      title="Check for GitHub updates (refreshes at most every 30 minutes)"
       className="mb-3 ml-auto flex items-center gap-2 rounded-full border border-primary/10 bg-primary/5 px-3 py-1.5 text-[11px] font-medium text-on-surface-variant transition-colors hover:border-primary/30 hover:text-primary"
     >
       <span className="relative flex h-2 w-2">
@@ -77,12 +77,20 @@ export default function Hero() {
           </div>
 
           <div className="hero-dashboard--floating">
-            {error ? (
+            {error && !lastUpdated ? (
               <div className="rounded-xl border border-red-400/20 bg-red-400/10 p-4 text-sm text-red-300">
                 Unable to load GitHub data: {error}
               </div>
             ) : (
               <>
+                {error && (
+                  <p
+                    role="status"
+                    className="mb-3 rounded-xl border border-amber-400/20 bg-amber-400/10 p-3 text-xs text-amber-200"
+                  >
+                    {error}
+                  </p>
+                )}
                 <div className="flex">
                   <LiveBadge
                     lastUpdated={lastUpdated}

@@ -6,6 +6,34 @@ import {
 } from "react-icons/fa";
 
 import profileImage from "../../assets/hero_pic.png";
+import { PROJECTS_DATA } from "../projects/ProjectsData";
+
+const expertise = [
+  {
+    title: "Frontend Development",
+    icon: FaReact,
+    technologies: ["React.js", "JavaScript", "Tailwind CSS", "HTML5", "CSS3"],
+  },
+  {
+    title: "Backend Development",
+    icon: FaServer,
+    technologies: ["Node.js", "Express.js", "REST APIs", "Authentication"],
+  },
+  {
+    title: "Mobile Development",
+    icon: FaMobileAlt,
+    technologies: ["Flutter", "Dart", "Responsive UI", "Cross Platform Apps"],
+  },
+  {
+    title: "Database Systems",
+    icon: FaDatabase,
+    technologies: ["MongoDB", "MySQL", "Database Design", "Optimization"],
+  },
+];
+
+const coreTechnologyCount = new Set(
+  expertise.flatMap((area) => area.technologies),
+).size;
 
 export const ABOUT_DATA = {
   badge: "About Me",
@@ -25,40 +53,16 @@ export const ABOUT_DATA = {
   mission:
     "My mission is to continuously improve my technical skills, contribute to impactful projects, and build software that combines performance, scalability, maintainability, and exceptional user experience.",
 
-   expertise: [
-    {
-      title: "Frontend Development",
-      icon: FaReact ,
-      technologies: ["React.js", "JavaScript", "Tailwind CSS", "HTML5", "CSS3"],
-    },
-
-    {
-      title: "Backend Development",
-      icon: FaServer,
-      technologies: ["Node.js", "Express.js", "REST APIs", "Authentication"],
-    },
-
-    {
-      title: "Mobile Development",
-      icon: FaMobileAlt,
-      technologies: ["Flutter", "Dart", "Responsive UI", "Cross Platform Apps"],
-    },
-
-    {
-      title: "Database Systems",
-      icon:  FaDatabase,
-      technologies: ["MongoDB", "MySQL", "Database Design", "Optimization"],
-    },
-  ],
+  expertise,
 
   stats: [
     {
-      number: "4+",
+      number: `${PROJECTS_DATA.length}+`,
       label: "Projects Built",
     },
 
     {
-      number: "15+",
+      number: `${coreTechnologyCount}+`,
       label: "Core Technologies",
     },
 

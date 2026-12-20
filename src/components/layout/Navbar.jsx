@@ -315,7 +315,9 @@ export default function Navbar() {
             <button
               type="button"
               onClick={toggleTheme}
-              aria-label="Toggle theme"
+              aria-label={
+                theme === "dark" ? "Switch to light theme" : "Switch to dark theme"
+              }
               className="flex h-10 w-10 items-center justify-center rounded-xl border border-primary/10 bg-background/40 text-on-surface-variant transition-all duration-300 hover:border-primary/30 hover:bg-primary/10 hover:text-primary"
             >
               <AnimatePresence mode="wait" initial={false}>
@@ -344,7 +346,9 @@ export default function Navbar() {
             <button
               type="button"
               onClick={toggleTheme}
-              aria-label="Toggle theme"
+              aria-label={
+                theme === "dark" ? "Switch to light theme" : "Switch to dark theme"
+              }
               className="flex h-10 w-10 items-center justify-center rounded-xl border border-primary/15 bg-background/50 text-primary transition-all duration-300 hover:bg-primary/10"
             >
               <ThemeIcon theme={theme} />

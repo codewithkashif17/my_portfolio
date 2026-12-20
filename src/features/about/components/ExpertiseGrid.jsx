@@ -149,7 +149,7 @@ export default function ExpertiseGrid({ expertise }) {
                     text-3xl
                   "
                 >
-                  {item.icon}
+                  <item.icon aria-hidden="true" focusable="false" />
                 </div>
 
                 {/* Title */}

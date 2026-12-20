@@ -25,6 +25,10 @@ import {
   SiPostman,
   SiHtml5,
   SiCss,
+  SiBootstrap,
+  SiPostgresql,
+  SiThreedotjs,
+  SiFramer,
 } from "react-icons/si";
 
 export const SKILL_CATEGORIES = [
@@ -109,6 +113,42 @@ export const SKILLS_DATA = {
       description:
         "Modern React framework concepts, routing and application architecture.",
       featured: false,
+    },
+    {
+      name: "Bootstrap 5",
+      icon: SiBootstrap,
+      level: 65,
+      experience: "Intermediate",
+      description:
+        "Responsive layouts and interface components used in the Product Catalog project.",
+      featured: true,
+    },
+    {
+      name: "Three.js / React Three Fiber",
+      icon: SiThreedotjs,
+      level: 55,
+      experience: "Intermediate",
+      description:
+        "Interactive 3D web visuals used in the 3D Design Portfolio project.",
+      featured: true,
+    },
+    {
+      name: "Framer Motion",
+      icon: SiFramer,
+      level: 65,
+      experience: "Intermediate",
+      description:
+        "Motion and transition effects used across portfolio interfaces.",
+      featured: true,
+    },
+    {
+      name: "SVG",
+      icon: FaCode,
+      level: 65,
+      experience: "Intermediate",
+      description:
+        "Scalable vector graphics used for interactive shapes in ShapeCraft.",
+      featured: true,
     },
   ],
 
@@ -210,6 +250,15 @@ export const SKILLS_DATA = {
         "Queries, joins, relationships, filtering and database fundamentals.",
       featured: false,
     },
+    {
+      name: "PostgreSQL",
+      icon: SiPostgresql,
+      level: 65,
+      experience: "Intermediate",
+      description:
+        "Relational database used to store and manage Product Catalog data.",
+      featured: true,
+    },
   ],
 
   tools: [
@@ -251,9 +300,15 @@ export const SKILLS_DATA = {
   ],
 };
 
+const technologyCount = new Set(
+  Object.values(SKILLS_DATA).flatMap((category) =>
+    category.map((skill) => skill.name),
+  ),
+).size;
+
 export const SKILL_STATS = [
   {
-    value: "15+",
+    value: `${technologyCount}+`,
     label: "Technologies",
     icon: FaCode,
   },

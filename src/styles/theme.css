@@ -1,33 +1,111 @@
-/* =========================================
-   PORTFOLIO THEME
-   Central source for all theme colors
-========================================= */
-
 :root {
-  /* Brand colors */
-  --color-gold: #d4af37;
-  --color-gold-light: #eac249;
-  --color-gold-dark: #c5a028;
+  --theme-secondary-fixed-dim: #eac249;
+  --theme-on-error-container: #ffdad6;
+  --theme-on-tertiary-container: #454544;
+  --theme-on-primary: #3c2f00;
+  --theme-on-secondary-container: #352800;
+  --theme-on-background: #e5e2e1;
+  --theme-tertiary-container: #b4b2b2;
+  --theme-outline-variant: #4d4635;
+  --theme-surface-container: #201f1f;
+  --theme-primary: #f2ca50;
+  --theme-inverse-primary: #735c00;
+  --theme-surface-container-high: #2a2a2a;
+  --theme-tertiary-fixed: #e5e2e1;
+  --theme-inverse-surface: #e5e2e1;
+  --theme-primary-fixed: #ffe088;
+  --theme-error: #ffb4ab;
+  --theme-surface: #1a1a1a;
+  --theme-on-primary-fixed: #241a00;
+  --theme-surface-variant: #353534;
+  --theme-outline: #99907c;
+  --theme-on-surface-variant: #d0c5af;
+  --theme-error-container: #93000a;
+  --theme-on-surface: #e5e2e1;
+  --theme-on-error: #690005;
+  --theme-surface-container-lowest: #0e0e0e;
+  --theme-primary-container: #d4af37;
+  --theme-surface-tint: #e9c349;
+  --theme-secondary-container: #b08c10;
+  --theme-secondary: #eac249;
+  --theme-on-secondary: #3d2f00;
+  --theme-on-tertiary: #313030;
+  --theme-tertiary: #d0cdcd;
+  --theme-inverse-on-surface: #313030;
+  --theme-background: #131313;
+  --theme-secondary-fixed: #ffe08b;
+  --theme-on-primary-container: #554300;
+  --theme-primary-fixed-dim: #e9c349;
+  --theme-surface-container-low: #1c1b1b;
+  --theme-surface-dim: #131313;
+  --theme-on-secondary-fixed: #241a00;
+  --theme-tertiary-fixed-dim: #c8c6c5;
+  --theme-surface-bright: #3a3939;
+  --theme-on-primary-fixed-variant: #574500;
+  --theme-on-tertiary-fixed: #1c1b1b;
+  --theme-surface-container-highest: #353534;
 
-  /* Dark theme surfaces */
-  --color-background: #131313;
-  --color-surface: #1a1a1a;
-
-  /* Text colors */
-  --color-text: #e5e2e1;
-  --color-text-muted: #d0c5af;
-
-  /* Borders and effects */
-  --color-border: #4d4635;
-  --color-selection-text: #ffffff;
+  --color-gold: var(--theme-primary-container);
+  --color-gold-light: var(--theme-primary);
+  --color-gold-dark: var(--theme-secondary-container);
+  --color-background: var(--theme-background);
+  --color-surface: var(--theme-surface);
+  --color-text: var(--theme-on-surface);
+  --color-text-muted: var(--theme-on-surface-variant);
+  --color-border: var(--theme-outline-variant);
+  --color-selection-text: var(--theme-on-primary);
 }
 
-/* Dark theme */
 html.dark {
   color-scheme: dark;
 }
 
-/* Light theme — we'll refine these values later */
 html:not(.dark) {
   color-scheme: light;
+
+  --theme-secondary-fixed-dim: #8a6800;
+  --theme-on-error-container: #410002;
+  --theme-on-tertiary-container: #1e3528;
+  --theme-on-primary: #ffffff;
+  --theme-on-secondary-container: #352800;
+  --theme-on-background: #201a0b;
+  --theme-tertiary-container: #d3e8d7;
+  --theme-outline-variant: #cbc4b1;
+  --theme-surface-container: #f2efe7;
+  --theme-primary: #806000;
+  --theme-inverse-primary: #eac249;
+  --theme-surface-container-high: #ece8de;
+  --theme-tertiary-fixed: #d3e8d7;
+  --theme-inverse-surface: #312f2a;
+  --theme-primary-fixed: #ffe088;
+  --theme-error: #ba1a1a;
+  --theme-surface: #fffef9;
+  --theme-on-primary-fixed: #241a00;
+  --theme-surface-variant: #e5e0d5;
+  --theme-outline: #79715e;
+  --theme-on-surface-variant: #5b5445;
+  --theme-error-container: #ffdad6;
+  --theme-on-surface: #201a0b;
+  --theme-on-error: #ffffff;
+  --theme-surface-container-lowest: #ffffff;
+  --theme-primary-container: #f1d77d;
+  --theme-surface-tint: #806000;
+  --theme-secondary-container: #f0dfab;
+  --theme-secondary: #775900;
+  --theme-on-secondary: #ffffff;
+  --theme-on-tertiary: #ffffff;
+  --theme-tertiary: #4b6254;
+  --theme-inverse-on-surface: #f6f1e7;
+  --theme-background: #f7f5ef;
+  --theme-secondary-fixed: #ffe08b;
+  --theme-on-primary-container: #332500;
+  --theme-primary-fixed-dim: #e9c349;
+  --theme-surface-container-low: #f8f6f0;
+  --theme-surface-dim: #dedbd2;
+  --theme-on-secondary-fixed: #241a00;
+  --theme-tertiary-fixed-dim: #b7cbbd;
+  --theme-surface-bright: #fffef9;
+  --theme-on-primary-fixed-variant: #574500;
+  --theme-on-tertiary-fixed: #1c1b1b;
+  --theme-surface-container-highest: #e6e1d7;
 }
